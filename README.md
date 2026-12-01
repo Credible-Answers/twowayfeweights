@@ -29,7 +29,7 @@ install.packages("TwoWayFEWeights")
  
 ## Julia
  
-A Julia version of `twowayfeweights`, developed by Paulo Gugelmo Cavalheiro Dias, is available from the official Julia registry. Source code: [TwoWayFEWeights.jl](https://github.com/Paulogcd/TwoWayFEWeights.jl). Full documentation: [here](https://www.paulogcd.com/TwoWayFEWeights.jl/dev/).
+A Julia version of `twowayfeweights` is available from the official Julia registry. Source code: [TwoWayFEWeights.jl](https://github.com/Paulogcd/TwoWayFEWeights.jl). Full documentation: [here](https://www.paulogcd.com/TwoWayFEWeights.jl/dev/).
  
 Installation:
  
@@ -353,6 +353,7 @@ rounding errors that affected older versions of the commands.
 -   Clément de Chaisemartin, Economics Department, Sciences Po, France.
 -   Xavier D’Haultfoeuille, CREST, Palaiseau, France.
 -   Grant McDermott, Amazon Inc., USA.
+-   Paulo Gugelmo Cavalheiro Dias,  Sciences Po, France.
 
 The development of this package was funded by the European Union (ERC,
 REALLYCREDIBLE,GA N°101043899).
